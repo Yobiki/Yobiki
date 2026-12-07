@@ -1,5 +1,5 @@
 # 💫 About Me:
- 👋 Hi, I'm Joydipp Mandal<br><br>I'm a Full Stack Developer with 2 years of experience, passionate about building modern, responsive, and user-friendly web applications.<br><br>💻 Skilled in React.js, JavaScript, Node.js, Express.js, MongoDB, and MySQL.<br><br>🚀 I love turning ideas into real-world projects and exploring new technologies.<br><br>🌱 Always learning, building, and improving.
+ 👋 Hi, I'm Joydip Mandal<br><br>I'm a Full Stack Developer with 2 years of experience, passionate about building modern, responsive, and user-friendly web applications.<br><br>💻 Skilled in React.js, JavaScript, Node.js, Express.js, MongoDB, and MySQL.<br><br>🚀 I love turning ideas into real-world projects and exploring new technologies.<br><br>🌱 Always learning, building, and improving.
 
 
 ## 🌐 Socials:
